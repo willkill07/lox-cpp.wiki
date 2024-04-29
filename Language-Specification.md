@@ -1,7 +1,10 @@
-Lox is:
-- A high-level language
+Lox is a:
+- high-level
 - dynamically typed
-- employs automatic memory management
+- object-oriented
+- automatic memory managed
+
+programming language
 
 ## Data Types
 
