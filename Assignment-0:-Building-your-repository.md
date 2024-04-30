@@ -9,6 +9,9 @@
 ### Outcome 1
 - CMake overview
 - Integrate a third-party library via CPM / FetchContent
+  - fmtlib/fmt -- better printing
+  - tl-expected -- `std::expected` < C++23
+  - tl-optional -- `std::optional` with monadic interface < C++23
 ### Outcome 2
 - File Input
 - Simple Execution of C++
