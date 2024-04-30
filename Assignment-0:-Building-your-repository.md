@@ -1,10 +1,14 @@
 # Goals / Outcomes
 
 1. Create a C++ project that leverages CMake for building
-   Topics covered:
-   - CMake overview
-   - Integrate a third-party library via CPM / FetchContent
-2. Design an entrypoint driver for lox which can either (1) open a file and read it or (2) read input from standard input. Input should be copied to standard output.
-   Topics covered:
-   - File Input
-   - Execution
+2. Design an entrypoint driver for lox which can either (1) open a file and read it or (2) read input from standard input.
+   - Lines should be read one-at-a-time (emulating a Read-Evaluate-Print loop)
+   - Input should be copied to standard output.
+
+## Topics covered:
+### Outcome 1
+- CMake overview
+- Integrate a third-party library via CPM / FetchContent
+### Outcome 2
+- File Input
+- Simple Execution of C++
