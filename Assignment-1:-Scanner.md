@@ -12,9 +12,12 @@
     - Member functions
       - `const` (accessor) + `[[nodiscard]]`
       - mutator
+  - Inheritance vs Aggregation vs Composition
 - Ownership
-  - avoiding raw pointers
+  - avoiding raw pointers (no raw call to `delete`/`free()`/`delete[]`)
+  - when `new` is appropriate?
   - `std::shared_ptr` vs `std::unique_ptr` vs local allocation
+  - `std::make_(shared|unique)` vs `std::(shared|unique)_ptr` construction
 - Enums
   - `enum` vs `enum class`
 - C++ Standard Library Containers (e.g. `vector`)
